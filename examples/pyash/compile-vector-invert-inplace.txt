@@ -1,6 +1,0 @@
-exists su name values ob ve num 1 -2 3 be vector ya
-
-ob name values be write do
-
-be invert ob name values at name all do
-ob name values be write do

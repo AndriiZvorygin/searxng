@@ -1,3 +1,0 @@
-exists su name doors ob ve bool truth lie truth be vector ya
-ob name doors at num 1 be invert do
-ob name doors be write do
