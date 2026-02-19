@@ -1,2 +1,0 @@
-#!/usr/bin/env bash
-node command/run_pya_program.mjs "$@"

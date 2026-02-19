@@ -1,5 +1,0 @@
-su name test refinery be refinery def
-su name step ob text "ok" be write do
-prah
-
-ob text "noop" from name test refinery to name text output be refinery do

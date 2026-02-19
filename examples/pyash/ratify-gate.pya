@@ -1,4 +1,0 @@
-su name flow be refinery def
-su name gate ob text "Approve?" be command propose
-exists su name after ob num 1 be number ya
-prah

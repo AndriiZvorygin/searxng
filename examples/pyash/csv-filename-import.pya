@@ -1,2 +1,0 @@
-from filename "quiz/fixtures/Bank Transaction.csv" from state csv to name people be read do
-ob name people to state csv be write do

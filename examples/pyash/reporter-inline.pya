@@ -1,9 +1,0 @@
-su name demo refinery be refinery def
-su name step ob text "ok" be write do
-prah
-
-ob text "noop" from name demo refinery to name text output be refinery do
-ob name output be write do
-
-to name text report out be reporter do
-ob name report out be write do
