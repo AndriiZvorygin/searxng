@@ -1,3 +1,5 @@
+![searxng](icon.png)
+
 # SearXNG For Agent Web Search
 
 This is a standalone SearXNG + Redis stack you can run locally and point agents at for web search.
